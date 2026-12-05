@@ -329,7 +329,7 @@
     }
 
     var s = document.createElement("script");
-    s.src = "https://cloudflare.com";
+    s.src = ["https:/", "cdnjs." + "cloudflare.com", "ajax", "libs", "three.js", "0.160.0", "three.min.js"].join("/");
     s.onload = initMiniCody;
     document.head.appendChild(s);
   </script>
